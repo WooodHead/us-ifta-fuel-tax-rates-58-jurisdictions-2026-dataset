@@ -1,0 +1,30 @@
+state_code,state_name,program_name,filing_cadence,gvw_min_lbs,gvw_max_lbs,rate_per_mile_usd,ifta_diesel_exempt,toll_exemption,portal,official_url
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,26001,30000,0.08250,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,30001,40000,0.10550,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,40001,50000,0.13250,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,50001,60000,0.16150,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,60001,70000,0.19350,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,70001,76000,0.21420,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+OR,Oregon,OR Weight-Mile Tax (Table A),Monthly / Quarterly,76001,80000,0.22860,true,None,Oregon Trucking Online (ODOT MCTD),https://www.oregon.gov/ODOT/MCT/Pages/FormsandTables.aspx
+NY,New York,NY Highway Use Tax (HUT),Quarterly,18001,26000,0.01200,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,26001,40000,0.02000,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,40001,50000,0.02600,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,50001,60000,0.03200,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,60001,70000,0.03600,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,70001,76000,0.03900,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+NY,New York,NY Highway Use Tax (HUT),Quarterly,76001,80000,0.04200,false,NY State Thruway toll miles exempt from HUT (still taxable for IFTA),NY DTF Online Services (OSCAR / HUT),https://www.tax.ny.gov/bus/hut/huidx.htm
+KY,Kentucky,KY Weight Distance Tax (KYU),Quarterly,60000,80000,0.02850,false,None (stacks on top of $0.246 base + $0.112 KY IFTA surcharge),KYTC Motor Carrier Portal (KYU),https://drive.ky.gov/Motor-Carriers/Pages/KYU.aspx
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,26001,36000,0.01650,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,36001,48000,0.02280,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,48001,60000,0.02980,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,60001,70000,0.03620,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,70001,78000,0.04140,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+NM,New Mexico,NM Weight-Distance Tax (WDT),Quarterly,78001,80000,0.04378,false,None,NM TRD Taxpayer Access Point (TAP),https://www.tax.newmexico.gov/businesses/weight-distance-tax/
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,26000,30000,0.02500,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,30001,40000,0.04100,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,40001,50000,0.06200,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,50001,60000,0.08800,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,60001,70000,0.11600,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,70001,78000,0.14800,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,78001,80000,0.15500,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee
+CT,Connecticut,CT Highway Use Fee (HUT),Monthly,80001,105500,0.17500,false,None,CT DRS myconneCT,https://portal.ct.gov/drs/taxes/highway-use-fee/highway-use-fee

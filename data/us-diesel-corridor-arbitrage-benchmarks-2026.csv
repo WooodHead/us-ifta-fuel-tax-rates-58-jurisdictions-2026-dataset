@@ -1,0 +1,16 @@
+pre_tax_rank,code,name,country,corridor_benchmark,sample_pump_price_usd_gal,ifta_base_diesel_tax_usd_gal,ifta_diesel_surcharge_usd_gal,true_pre_tax_diesel_usd_gal
+1,GA,Georgia,US,Atlanta / Savannah I-75 corridor,3.550,0.3620,0.0000,3.188
+2,TX,Texas,US,Amarillo TA / I-40 corridor,3.390,0.2000,0.0000,3.190
+3,IN,Indiana,US,Gary Petro / I-80-65 corridor,3.820,0.5900,0.2100,3.230
+4,FL,Florida,US,Jacksonville I-95 corridor,3.620,0.3860,0.0000,3.234
+5,KY,Kentucky,US,Louisville I-65 corridor,3.540,0.2460,0.1120,3.294
+6,OH,Ohio,US,Toledo I-80/90 corridor,3.790,0.4700,0.0000,3.320
+7,VA,Virginia,US,Roanoke I-81 corridor,3.680,0.3180,0.1480,3.362
+8,NM,New Mexico,US,Gallup Flying J / I-40 corridor,3.580,0.2100,0.0000,3.370
+9,AB,Alberta,CA,Calgary / QEII corridor (USD/US-gal eq.),3.740,0.3540,0.0000,3.386
+10,MI,Michigan,US,Detroit I-94 border corridor,3.880,0.4830,0.0000,3.397
+11,AZ,Arizona,US,Kingman Love's / I-40 corridor,3.690,0.2600,0.0000,3.430
+12,PA,Pennsylvania,US,Harrisburg / I-80 corridor,4.190,0.7410,0.0000,3.449
+13,IL,Illinois,US,Chicago metro I-80/I-55 corridor,4.240,0.7790,0.0000,3.461
+14,ON,Ontario,CA,Windsor Hwy 401 border (USD/US-gal eq.),3.920,0.2460,0.0000,3.674
+15,CA,California,US,Bakersfield Pilot / I-5-99 corridor,4.850,0.9960,0.0000,3.854
